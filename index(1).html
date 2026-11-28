@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100719">
+<title>Minha Thyna 💜 | Thyna &amp; Vinz</title>
+<style>
+html,body{margin:0;min-height:100%;background:#100719;color:#fff;font-family:Arial,sans-serif}
+#load-error{max-width:680px;margin:12vh auto;padding:28px 22px;text-align:center;line-height:1.7;color:#eadcff}
+#load-error a{color:#fff}
+</style>
+</head>
+<body>
+<div id="load-error">Carregando a surpresa da Thyna…</div>
+<script>
+(async function(){
+  const source = "https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/f0ec2c0720dbfd5e1a0a24efbc3aca9d7d1ec01c/index.html";
+  try {
+    const response = await fetch(source, {cache:"no-store"});
+    if (!response.ok) throw new Error("Não foi possível carregar o arquivo original (" + response.status + ").");
+    let page = await response.text();
+
+    /* As imagens estão na raiz do repositório, não na pasta /fotos. */
+    page = page.replaceAll("./fotos/", "./");
+
+    /* Evita que cartas e textos longos sejam cortados quando abertos. */
+    const fixes = `
+.secret.open {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+.destiny-interaction.open .destiny-reveal {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  opacity: 1;
+  transform: translateY(0);
+}
+.story-note, .alliance-content,
+.story-note p, .alliance-content p {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+.photo img, .memory-photo, .star-map {
+  max-width: 100%;
+}
+@media(max-width:700px) {
+  .photo img { width:100%; height:auto; max-height:none; object-fit:contain; }
+}`;
+    page = page.replace("</style>", fixes + "\n</style>");
+    document.open();
+    document.write(page);
+    document.close();
+  } catch (error) {
+    document.getElementById("load-error").innerHTML =
+      "Não consegui carregar a página original agora.<br>" +
+      "Verifique sua conexão e tente novamente.<br><small>" +
+      String(error.message || error) + "</small>";
+  }
+})();
+</script>
+</body>
+</html>
