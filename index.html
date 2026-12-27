@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#25101f">
+<title>Thyna &amp; Vinz — nossa história</title>
+<style>
+:root{--wine:#541d35;--wine2:#2b1425;--cream:#fff8ed;--gold:#c6a36a;--pink:#e9c9d7}
+html,body{margin:0;min-height:100%;background:#100719;color:#fff;font-family:Inter,Arial,sans-serif}
+#load-error{max-width:680px;margin:12vh auto;padding:28px 22px;text-align:center;line-height:1.7;color:#eadcff}
+#load-error a{color:#fff}
+#extras-nav{position:fixed;z-index:9999;right:12px;top:12px;display:none;gap:7px;flex-wrap:wrap;justify-content:flex-end;max-width:min(95vw,650px)}
+body.site-open #extras-nav{display:flex}
+#extras-nav a{font:500 12px Arial,sans-serif;text-decoration:none;color:#fff8ed;background:#4b2037eF;border:1px solid #c6a36a99;padding:9px 12px;border-radius:999px;backdrop-filter:blur(8px)}
+.extra-section{min-height:80vh;padding:75px 18px;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate}
+.extra-inner{width:min(900px,100%);margin:auto;text-align:center}
+.extra-eyebrow{letter-spacing:.2em;text-transform:uppercase;font:11px Arial;color:#e2c6d3}
+.extra-section h2{font:500 clamp(2.3rem,6vw,4.2rem) Georgia,serif;color:#fff0e4;margin:12px 0 20px}
+.extra-card{background:linear-gradient(135deg,#fffaf2,#eee1d1);color:#392b3e;padding:clamp(24px,5vw,54px);border:1px solid #c6a36a88;box-shadow:0 25px 80px #0008;max-width:800px;margin:auto;text-align:left;line-height:1.85;font:clamp(17px,2.4vw,21px) Georgia,serif}
+.extra-card p{margin:0 0 18px}
+.extra-card p:last-child{margin-bottom:0}
+.extra-script{font:clamp(30px,6vw,46px) 'Great Vibes',cursive;color:#8b4961}
+.extra-btn{border:1px solid #c6a36a;background:linear-gradient(135deg,#6d2946,#35192c);color:#fff8ed;border-radius:999px;padding:13px 22px;font-size:15px;cursor:pointer}
+.extra-hidden{display:none}
+.extra-hidden.open{display:block;animation:fadein .7s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#book-frame{width:100%;height:min(90vh,900px);min-height:680px;border:1px solid #c6a36a88;border-radius:20px;background:#25101f;box-shadow:0 25px 80px #0008}
+.diary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left;max-width:760px;margin:25px auto}
+.diary label{display:flex;gap:10px;align-items:flex-start;background:#ffffff0d;border:1px solid #ffffff22;border-radius:15px;padding:15px;line-height:1.5}
+.diary input{accent-color:#c58a9e;transform:scale(1.15);margin-top:4px}
+.secret-stars{font-size:38px;letter-spacing:15px;color:#e9c9d7;cursor:pointer}
+@media(max-width:650px){#extras-nav{left:8px;right:8px;top:8px;justify-content:center}#extras-nav a{font-size:10px;padding:8px 9px}.diary{grid-template-columns:1fr}#book-frame{min-height:720px;height:82vh}}
+</style>
+</head>
+<body>
+<div id="load-error">Preparando a surpresa da Thyna…</div>
+<script>
+(async function(){
+ const source="https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/f0ec2c0720dbfd5e1a0a24efbc3aca9d7d1ec01c/index.html";
+ try{
+  const response=await fetch(source,{cache:"no-store"});
+  if(!response.ok)throw new Error("Não foi possível carregar a versão original ("+response.status+").");
+  let page=await response.text();
+  page=page.replaceAll("./fotos/","https://raw.githubusercontent.com/rodriguesvicenzzo0-ship-it/minha-thyna/main/");
+  page=page.replace("</style>",`
+#extras-nav{position:fixed;z-index:9999;right:12px;top:12px;display:none;gap:7px;flex-wrap:wrap;justify-content:flex-end;max-width:min(95vw,650px)}
+body.site-open #extras-nav{display:flex}
+#extras-nav a{font:500 12px Arial,sans-serif;text-decoration:none;color:#fff8ed;background:#4b2037ef;border:1px solid #c6a36a99;padding:9px 12px;border-radius:999px;backdrop-filter:blur(8px)}
+.extra-section{min-height:80vh;padding:75px 18px;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate}
+.extra-inner{width:min(900px,100%);margin:auto;text-align:center}
+.extra-eyebrow{letter-spacing:.2em;text-transform:uppercase;font:11px Arial;color:#e2c6d3}
+.extra-section h2{font:500 clamp(2.3rem,6vw,4.2rem) Georgia,serif;color:#fff0e4;margin:12px 0 20px}
+.extra-card{background:linear-gradient(135deg,#fffaf2,#eee1d1);color:#392b3e;padding:clamp(24px,5vw,54px);border:1px solid #c6a36a88;box-shadow:0 25px 80px #0008;max-width:800px;margin:auto;text-align:left;line-height:1.85;font:clamp(17px,2.4vw,21px) Georgia,serif}
+.extra-card p{margin:0 0 18px}.extra-card p:last-child{margin-bottom:0}
+.extra-script{font:clamp(30px,6vw,46px) 'Great Vibes',cursive;color:#8b4961}
+.extra-btn{border:1px solid #c6a36a;background:linear-gradient(135deg,#6d2946,#35192c);color:#fff8ed;border-radius:999px;padding:13px 22px;font-size:15px;cursor:pointer}
+.extra-hidden{display:none}.extra-hidden.open{display:block;animation:fadein .7s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#book-frame{width:100%;height:min(90vh,900px);min-height:680px;border:1px solid #c6a36a88;border-radius:20px;background:#25101f;box-shadow:0 25px 80px #0008}
+.diary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left;max-width:760px;margin:25px auto}
+.diary label{display:flex;gap:10px;align-items:flex-start;background:#ffffff0d;border:1px solid #ffffff22;border-radius:15px;padding:15px;line-height:1.5}
+.diary input{accent-color:#c58a9e;transform:scale(1.15);margin-top:4px}
+.secret-stars{font-size:38px;letter-spacing:15px;color:#e9c9d7;cursor:pointer}
+@media(max-width:650px){#extras-nav{left:8px;right:8px;top:8px;justify-content:center}#extras-nav a{font-size:10px;padding:8px 9px}.diary{grid-template-columns:1fr}#book-frame{min-height:720px;height:82vh}}
+.secret.open{max-height:none!important;height:auto!important;overflow:visible!important}
+.destiny-interaction.open .destiny-reveal{max-height:none!important;height:auto!important;overflow:visible!important;opacity:1;transform:none}
+.story-note,.alliance-content,.story-note p,.alliance-content p{max-height:none!important;height:auto!important;overflow:visible!important;white-space:normal!important;overflow-wrap:anywhere}
+.photo img,.memory-photo,.star-map{max-width:100%}
+@media(max-width:700px){.photo img{width:100%;height:auto;max-height:none;object-fit:contain}}
+</style>`);
+  const additions=`
+<nav id="extras-nav" aria-label="Novas partes da surpresa">
+ <a href="#carta-dias-dificeis">Carta para dias difíceis</a><a href="#experiencias">Nossa lista</a><a href="#livro-thyna">Livro de 365 motivos</a>
+</nav>
+<section class="extra-section" id="carta-dias-dificeis"><div class="extra-inner">
+ <div class="extra-eyebrow">abra quando precisar de carinho</div><h2>Uma carta para os dias difíceis</h2>
+ <p style="color:#eadcff;line-height:1.8">Nem todo dia precisa ser perfeito. Esta carta fica aqui para quando você quiser lembrar que merece cuidado, respeito e acolhimento.</p>
+ <button class="extra-btn" onclick="document.getElementById('letter-reveal').classList.toggle('open')">Abrir o envelope</button>
+ <div id="letter-reveal" class="extra-hidden"><div class="extra-card" style="margin-top:25px">
+ <p class="extra-script">Para a minha querida Thyna,</p>
+ <p>Se hoje as coisas estiverem pesadas, não se cobre por conseguir resolver tudo de uma vez. Você não precisa fingir estar bem, nem encontrar as palavras certas o tempo inteiro. Seus sentimentos merecem espaço e respeito.</p>
+ <p>Quero que você se lembre de que não precisa conquistar carinho sendo perfeita. Você merece ser ouvida, tratada com paciência e acolhida também nos dias comuns, cansativos ou confusos. Se quiser conversar, eu quero ouvir; se precisar de um tempo, quero respeitar. O importante é que você nunca se sinta obrigada a esconder o que sente.</p>
+ <p>Eu admiro a pessoa que você é, inclusive nas partes que você ainda está descobrindo. Que esta pequena carta seja um lembrete de que você é importante e merece gentileza, começando pela gentileza consigo mesma.</p>
+ <p class="extra-script" style="text-align:right">ass.: Seu vinz</p></div></div>
+</div></section>
+<section class="extra-section" id="mensagens-escondidas"><div class="extra-inner">
+ <div class="extra-eyebrow">um segredo pelo caminho</div><h2>Tem carinho escondido por aqui</h2>
+ <p style="color:#eadcff">Toque nas estrelas para revelar uma mensagem.</p>
+ <div class="secret-stars" onclick="document.getElementById('hidden-note').classList.toggle('open')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('hidden-note').classList.toggle('open')}">✦ ✧ ✦</div>
+ <div id="hidden-note" class="extra-hidden"><p class="extra-script">Meu lugar favorito também pode ser uma conversa boba com você.</p></div>
+</div></section>
+<section class="extra-section" id="experiencias"><div class="extra-inner">
+ <div class="extra-eyebrow">coisas que ainda queremos viver</div><h2>Nosso pequeno diário de aventuras</h2>
+ <p style="color:#eadcff">Marquem juntos quando cada lembrança acontecer. As escolhas ficam guardadas neste aparelho.</p>
+ <div class="diary" id="diary-list">
+ <label><input type="checkbox"> Fazer um passeio sem pressa e descobrir um lugar novo.</label>
+ <label><input type="checkbox"> Ver o pôr do sol juntos.</label>
+ <label><input type="checkbox"> Tirar muitas fotografias de um dia simples.</label>
+ <label><input type="checkbox"> Fazer uma noite de filmes escolhidos pelos dois.</label>
+ <label><input type="checkbox"> Experimentar uma comida que nenhum dos dois conhece.</label>
+ <label><input type="checkbox"> Criar uma tradição só nossa para o Natal.</label>
+ <label><input type="checkbox"> Escrever cartas para abrir no futuro.</label>
+ <label><input type="checkbox"> Visitar um lugar que um dos dois sempre quis conhecer.</label>
+ <label><input type="checkbox"> Ter um dia inteiro dedicado a fazer algo que os dois gostem.</label>
+ <label><input type="checkbox"> Relembrar nosso primeiro encontro e contar o que mais marcou.</label>
+ </div>
+</div></section>
+<section class="extra-section" id="livro-thyna"><div class="extra-inner">
+ <div class="extra-eyebrow">uma coleção de pequenos infinitos</div><h2>O livro da Thyna</h2>
+ <p style="color:#eadcff;line-height:1.8">A versão digital do livro e das quatro cartas fica logo abaixo. Use os controles para folhear no celular ou no computador.</p>
+ <iframe id="book-frame" src="./livro-e-cartas.html" title="Livro de 365 motivos e quatro cartas para Thyna"></iframe>
+</div></section>
+<script>
+document.querySelectorAll("#diary-list input").forEach((box,i)=>{
+ const key="thyna-diary-"+i;
+ try{box.checked=localStorage.getItem(key)==="1";}catch(e){}
+ box.addEventListener("change",()=>{try{localStorage.setItem(key,box.checked?"1":"0");}catch(e){}});
+});
+<\/script>`;
+  page=page.replace("</body>",additions+"</body>");
+  document.open();document.write(page);document.close();
+ }catch(err){document.getElementById("load-error").innerHTML="Não consegui carregar a página original agora.<br>Confira sua conexão e tente novamente.<br><small>"+String(err.message||err)+"</small>";}
+})();
+</script>
+</body></html>
